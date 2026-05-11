@@ -1,1 +1,1 @@
-Moved away from github to a self hosted alternative. All future projects hosted there: https://git.dyno.cx/Sardiniangale
+All my "serious projects" will be hosted here, however for most of my projects they are primarily on https://git.dyno.cx/Sardiniangale
